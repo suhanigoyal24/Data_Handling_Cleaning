@@ -1,0 +1,6 @@
+LOAD DATA INFILE 'D:/Downloads/question_bank_clean.csv'
+INTO TABLE question_bank
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
